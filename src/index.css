@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #0b0a14;
+  --bg-card: #141224;
+  --bg-muted: #1d1a33;
+  --text-main: #f4f2ff;
+  --text-muted: #a6a0c4;
+  --border-subtle: rgba(244, 242, 255, 0.12);
+  --accent: #7c5cff;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: "Montserrat", sans-serif;
+  }
+
+  /* Hide number input spinners */
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+.font-brand {
+  font-family: "Michroma", sans-serif;
+}
+
+.font-subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+}
+
+.font-tagline {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
